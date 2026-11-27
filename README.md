@@ -9,7 +9,6 @@
 | 星连VPN | 2.6.6 | `com.singlink.singlinkvpn` | 73.1 MB | Android 8.0+ | arm64-v8a | [VPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v2.6.6/VPN.apk) |
 | Edge VPN | 1.4.9 | `com.edgevpn.secure.proxy.unblock` | 28.1 MB | Android 8.0+ | arm64-v8a | [Edge.VPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v1.4.9/Edge.VPN.apk) |
 | GoFlyVPN | 6.1.0 | `com.ambrose.overwall` | 55.7 MB | Android 9.0+ | arm64-v8a / armeabi-v7a | [GoFlyVPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v6.1.0/GoFlyVPN.apk) |
-| V2VPN | 26.10.21 | `com.wrongchao.v2vpn` | 8.6 MB | Android 12.0+ | arm64-v8a | [v2vpn.apk](https://github.com/jlhc1216/vpn-/releases/download/v26.10.21/v2vpn.apk) |
 
 > 历史版本、更新说明与 SHA256 校验值见 [Releases](https://github.com/jlhc1216/vpn-/releases)。
 
