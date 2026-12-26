@@ -8,8 +8,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 星连VPN | 2.6.6 | `com.singlink.singlinkvpn` | 73.1 MB | Android 8.0+ | arm64-v8a | [VPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v2.6.6/VPN.apk) |
 | Edge VPN | 1.4.9 | `com.edgevpn.secure.proxy.unblock` | 28.1 MB | Android 8.0+ | arm64-v8a | [Edge.VPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v1.4.9/Edge.VPN.apk) |
-| GoFlyVPN | 6.3.0 | `com.ambrose.overwall` | 13.9 MB | Android 12L+ | 通用 | [GoFlyVPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v6.3.0/GoFlyVPN.apk)<br>历史版本：[6.1.0](https://github.com/jlhc1216/vpn-/releases/download/v6.1.0/GoFlyVPN.apk) |
-| V2VPN | 26.12.13 | `com.wrongchao.v2vpn` | 8.7 MB | Android 12L+ | 通用 | [V2VPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v26.12.13/V2VPN.apk)<br>历史版本：[26.12.12](https://github.com/jlhc1216/vpn-/releases/download/v26.12.12/V2VPN.apk) |
+| GoFlyVPN | 6.3.0 | `com.ambrose.overwall` | 13.9 MB | Android 12L+ | 通用 | [GoFlyVPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v6.3.0/GoFlyVPN.apk)<br>[历史版本](https://github.com/jlhc1216/vpn-/blob/main/GoFlyVPN-%E5%8E%86%E5%8F%B2%E7%89%88%E6%9C%AC.md) |
+| V2VPN | 26.12.13 | `com.wrongchao.v2vpn` | 8.7 MB | Android 12L+ | 通用 | [V2VPN.apk](https://github.com/jlhc1216/vpn-/releases/download/v26.12.13/V2VPN.apk)<br>[历史版本](https://github.com/jlhc1216/vpn-/blob/main/V2VPN-%E5%8E%86%E5%8F%B2%E7%89%88%E6%9C%AC.md) |
 
 > 历史版本、更新说明与 SHA256 校验值见 [Releases](https://github.com/jlhc1216/vpn-/releases)。
 
