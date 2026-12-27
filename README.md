@@ -1,18 +1,10 @@
-<p align="center"><img src="assets/hero.gif" alt="Android 客户端" width="100%"></p>
-
-<div align="center">
-
-### [✦ 进入动态门户](https://jlhc1216.github.io/vpn-/)
-
-**动画背景 · 滚动入场 · 悬浮联动 · 搜索筛选 · 版本弹窗 · 深浅主题**
-
-</div>
+<p align="center"><img src="assets/hero-ultra.gif" alt="Android 客户端 · 动态主视觉" width="100%"></p>
 
 <h1 align="center">Android 客户端安装包合集</h1>
 <p align="center"><strong>四个应用 · 六个 Release · 每个版本都有清楚的系统要求与校验信息</strong></p>
 
 <p align="center">
-[✨ 动态门户](https://jlhc1216.github.io/vpn-/) · [下载中心](下载中心.md) · [应用档案](apps/README.md) · [安装校验](guides/安装与校验.md) · [项目说明](meta/项目说明.md)
+[下载中心](下载中心.md) · [应用档案](apps/README.md) · [安装校验](guides/安装与校验.md) · [项目说明](meta/项目说明.md)
 </p>
 
 > [!TIP]
@@ -27,6 +19,10 @@
 | 星连VPN | 2.6.6 | Android 8.0+ · arm64-v8a | 73.1 MB | [应用页](./apps/%E6%98%9F%E8%BF%9EVPN.md) · [下载](https://github.com/jlhc1216/vpn-/releases/download/v2.6.6/VPN.apk) |
 | Edge VPN | 1.4.9 | Android 8.0+ · arm64-v8a | 26.8 MB | [应用页](./apps/Edge%20VPN.md) · [下载](https://github.com/jlhc1216/vpn-/releases/download/v1.4.9/Edge.VPN.apk) |
 
+
+## 动态版本矩阵
+
+<p align="center"><img src="assets/matrix.gif" alt="GoFlyVPN、V2VPN 与星连 VPN 动态版本矩阵" width="100%"></p>
 
 ## 四个入口，各管一件事
 
