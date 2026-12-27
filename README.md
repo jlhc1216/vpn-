@@ -1,10 +1,18 @@
-<p align="center"><img src="assets/hero.png" alt="Android 客户端" width="100%"></p>
+<p align="center"><img src="assets/hero.gif" alt="Android 客户端" width="100%"></p>
+
+<div align="center">
+
+### [✦ 进入动态门户](https://jlhc1216.github.io/vpn-/)
+
+**动画背景 · 滚动入场 · 悬浮联动 · 搜索筛选 · 版本弹窗 · 深浅主题**
+
+</div>
 
 <h1 align="center">Android 客户端安装包合集</h1>
 <p align="center"><strong>四个应用 · 六个 Release · 每个版本都有清楚的系统要求与校验信息</strong></p>
 
 <p align="center">
-[下载中心](下载中心.md) · [应用档案](apps/README.md) · [安装校验](guides/安装与校验.md) · [项目说明](meta/项目说明.md)
+[✨ 动态门户](https://jlhc1216.github.io/vpn-/) · [下载中心](下载中心.md) · [应用档案](apps/README.md) · [安装校验](guides/安装与校验.md) · [项目说明](meta/项目说明.md)
 </p>
 
 > [!TIP]
