@@ -9,7 +9,7 @@
 
 | 应用 | 包名 | 最新收录 | 详情 |
 | --- | --- | --- | --- |
-| GoFlyVPN | `com.ambrose.overwall` | 6.3.0 | [进入](./GoFlyVPN.md) |
+| GoFlyVPN | `com.ambrose.overwall` | 6.3.1 | [进入](./GoFlyVPN.md) |
 | V2VPN | `com.wrongchao.v2vpn` | 26.12.13 | [进入](./V2VPN.md) |
 | 星连VPN | `com.singlink.singlinkvpn` | 2.6.6 | [进入](./%E6%98%9F%E8%BF%9EVPN.md) |
 | Edge VPN | `com.edgevpn.secure.proxy.unblock` | 1.4.9 | [进入](./Edge%20VPN.md) |

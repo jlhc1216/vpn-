@@ -7,18 +7,18 @@
 > 本页所有下载均落在 **jlhc1216 自己的仓库**；版本、体积、SHA256 与 Release 状态以 GitHub 当前资产为准。
 # GoFlyVPN
 
-GoFlyVPN Android 客户端；新版体积较小，最低系统要求与旧版不同，下载前先看版本档案。
+GoFlyVPN Android 客户端；不同版本的最低系统要求与体积差异较大，下载前先看版本档案。
 
 | 字段 | 当前版本信息 |
 | --- | --- |
-| 版本 | 6.3.0 · versionCode 98 |
+| 版本 | 6.3.1 · versionCode 100 |
 | 包名 | `com.ambrose.overwall` |
-| 系统 | Android 12L+ |
-| CPU 架构 | 通用 |
-| 大小 | 13.9 MB |
-| SHA256 | `750cdc3ff95df36e62fdbf278b9d5f4d03ca812d00f25ab9653d71b725eeb029` |
+| 系统 | Android 9.0+（minSdk 28） |
+| CPU 架构 | 通用（arm64-v8a / armeabi-v7a） |
+| 大小 | 59.9 MB |
+| SHA256 | `3826720a2b23f8ae58829d56b442a65ef93ddb6751d1b4160512e824739b2b12` |
 
-**[下载 6.3.0](https://github.com/jlhc1216/vpn-/releases/download/v6.3.0/GoFlyVPN.apk)** · [Release](https://github.com/jlhc1216/vpn-/releases/tag/v6.3.0)
+**[下载 6.3.1](https://github.com/jlhc1216/vpn-/releases/download/v6.3.1/GoFlyVPN.apk)** · [Release](https://github.com/jlhc1216/vpn-/releases/tag/v6.3.1)
 
 **[历史版本](../GoFlyVPN-历史版本.md)**
 
